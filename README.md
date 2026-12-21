@@ -42,3 +42,4 @@ after that customize your config as usual: `make menuconfig`
 * [7.1](x86_64/v7.1/)
 * [7.2](x86_64/v7.2/)
 * [7.3](x86_64/v7.3/)
+* [7.4](x86_64/v7.4/)
